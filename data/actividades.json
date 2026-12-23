@@ -1,0 +1,65 @@
+[
+  {
+    "id": "lanzamiento-contenido-publico",
+    "category": "Lanzamiento institucional",
+    "title": "Lanzamiento de Contenido Público",
+    "date": "2026-08-14",
+    "time": "18:00",
+    "location": "Auditorio FACEA, Universidad de Valparaíso · Las Heras",
+    "description": "El centro de estudios inició sus actividades públicas con la participación de la exministra del Trabajo Jeannette Jara, quien presentó «La contrarreforma laboral de Kast y los desafíos de Chile». La jornada reunió a dirigencias sociales, sindicales, estudiantiles, territoriales y autoridades locales y regionales.",
+    "photos": [
+      {
+        "src": "Actividades/Lanzamiento-2026/lanzamiento-01.jpg",
+        "alt": "Jeannette Jara expone ante el público del auditorio de FACEA durante el lanzamiento de Contenido Público.",
+        "caption": "Jeannette Jara presenta su exposición · Contenido Público"
+      },
+      {
+        "src": "Actividades/Lanzamiento-2026/lanzamiento-02.jpg",
+        "alt": "Asistentes reunidos en el auditorio de FACEA durante el lanzamiento de Contenido Público.",
+        "caption": "Asistentes al lanzamiento · Contenido Público"
+      },
+      {
+        "src": "Actividades/Lanzamiento-2026/lanzamiento-03.jpg",
+        "alt": "Público aplaude durante la jornada de lanzamiento de Contenido Público en FACEA.",
+        "caption": "Encuentro y diálogo · Contenido Público"
+      }
+    ],
+    "photoGallery": {
+      "title": "Carrusel fotográfico oficial del lanzamiento de Contenido Público",
+      "embedUrl": "https://www.instagram.com/p/DcKI81llY-f/embed/",
+      "url": "https://www.instagram.com/contenidopublico.valparaiso/p/DcKI81llY-f/"
+    },
+    "videos": [
+      {
+        "title": "Registro del lanzamiento y testimonios · 16 de agosto de 2026",
+        "embedUrl": "https://www.instagram.com/reel/DcH10oHObHI/embed/",
+        "url": "https://www.instagram.com/contenidopublico.valparaiso/reel/DcH10oHObHI/"
+      },
+      {
+        "title": "Invitación al lanzamiento · 13 de agosto de 2026",
+        "embedUrl": "https://www.instagram.com/reel/Db_0Gsuu0oT/embed/",
+        "url": "https://www.instagram.com/contenidopublico.valparaiso/reel/Db_0Gsuu0oT/"
+      },
+      {
+        "title": "Registro de Jeannette Jara en el lanzamiento · Xanadu Radio",
+        "url": "https://www.facebook.com/somosxanadu/videos/la-excandidata-presidencial-particip%C3%B3-en-el-lanzamiento-de-contenido-p%C3%BAblico-nue/1373160571087741/"
+      }
+    ],
+    "press": [
+      {
+        "medium": "Universidad de Valparaíso · RVL",
+        "date": "14 de agosto de 2026",
+        "title": "Jeannette Jara inauguró labor del nuevo centro de estudios Contenido Público",
+        "excerpt": "La cobertura informa la inauguración del Centro de Estudios Contenido Público en la Región de Valparaíso.",
+        "url": "https://rvl.uv.cl/noticias/11894-jeannette-jara-inauguro-labor-del-nuevo-centro-de-estudios-contenido-publico"
+      },
+      {
+        "medium": "El Martutino",
+        "date": "17 de agosto de 2026",
+        "title": "Jeannette Jara participa en lanzamiento de nuevo centro de estudios en Valparaíso y aborda agenda laboral del gobierno de Kast",
+        "excerpt": "La nota sitúa la actividad en el auditorio de FACEA y recoge el enfoque regional del centro de estudios y su vínculo con organizaciones sociales, sindicales y territoriales.",
+        "url": "https://www.elmartutino.cl/noticia/politica/jeannette-jara-participa-en-lanzamiento-de-nuevo-centro-de-estudios-en-valparaiso-y"
+      }
+    ]
+  }
+]
