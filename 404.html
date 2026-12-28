@@ -1,0 +1,171 @@
+<!doctype html>
+<html lang="es-CL">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#FBF9F4">
+    <meta name="robots" content="noindex">
+    <title>Página no encontrada (404) | Contenido Público</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <style>
+      :root {
+        --paper: #fbf9f4;
+        --surface: #ffffff;
+        --border: #e1ded7;
+        --navy: #21204c;
+        --red: #a61e34;
+        --teal: #18908e;
+        --teal-text: #12706e;
+        --ochre: #dd8f2d;
+        --purple: #6a4088;
+        --muted: #626178;
+      }
+
+      *, *::before, *::after { box-sizing: border-box; }
+
+      body {
+        margin: 0;
+        min-height: 100vh;
+        display: flex;
+        flex-direction: column;
+        background: var(--paper);
+        color: var(--navy);
+        font-family: "Inter", "Segoe UI", Arial, sans-serif;
+        line-height: 1.6;
+      }
+
+      .brand-ribbon {
+        display: grid;
+        height: 8px;
+        grid-template-columns: repeat(5, 1fr);
+      }
+
+      .r-red { background: var(--red); }
+      .r-ochre { background: var(--ochre); }
+      .r-purple { background: var(--purple); }
+      .r-teal { background: var(--teal); }
+      .r-navy { background: var(--navy); }
+
+      main {
+        flex: 1;
+        display: grid;
+        place-items: center;
+        padding: 2.5rem 1.25rem;
+      }
+
+      .card {
+        width: min(100%, 620px);
+        padding: clamp(1.75rem, 5vw, 3rem);
+        border: 1px solid var(--border);
+        border-top: 6px solid var(--red);
+        border-radius: 20px;
+        background: var(--surface);
+        box-shadow: 0 14px 36px rgb(33 32 76 / 7%);
+      }
+
+      .kicker {
+        margin: 0 0 0.75rem;
+        color: var(--teal-text);
+        font-size: 0.74rem;
+        font-weight: 800;
+        letter-spacing: 0.12em;
+        text-transform: uppercase;
+      }
+
+      .code {
+        margin: 0;
+        color: var(--navy);
+        font-size: clamp(3.4rem, 10vw, 5.2rem);
+        font-weight: 800;
+        letter-spacing: -0.06em;
+        line-height: 1;
+      }
+
+      h1 {
+        margin: 0.75rem 0 0.65rem;
+        font-size: clamp(1.4rem, 3vw, 2rem);
+        letter-spacing: -0.04em;
+        line-height: 1.2;
+      }
+
+      p {
+        margin: 0;
+        color: var(--muted);
+        font-size: 0.95rem;
+      }
+
+      .actions {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        gap: 0.85rem 1.25rem;
+        margin-top: 1.75rem;
+      }
+
+      .btn {
+        display: inline-flex;
+        min-height: 46px;
+        align-items: center;
+        gap: 0.6rem;
+        padding: 0.7rem 1.3rem;
+        border-radius: 999px;
+        background: var(--navy);
+        color: var(--surface);
+        font-size: 0.86rem;
+        font-weight: 700;
+        text-decoration: none;
+        transition: background 160ms ease, transform 160ms ease;
+      }
+
+      .btn:hover {
+        background: #34336c;
+        transform: translateY(-1px);
+      }
+
+      .link {
+        color: var(--navy);
+        font-size: 0.86rem;
+        font-weight: 700;
+        text-underline-offset: 4px;
+      }
+
+      .link:hover {
+        color: var(--red);
+      }
+
+      footer {
+        padding: 1.25rem;
+        text-align: center;
+        color: var(--muted);
+        font-size: 0.78rem;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="brand-ribbon" aria-hidden="true">
+      <span class="r-red"></span>
+      <span class="r-ochre"></span>
+      <span class="r-purple"></span>
+      <span class="r-teal"></span>
+      <span class="r-navy"></span>
+    </div>
+
+    <main>
+      <section class="card" aria-labelledby="error-title">
+        <p class="kicker">Contenido Público · Centro de Estudios</p>
+        <p class="code" aria-hidden="true">404</p>
+        <h1 id="error-title">Esta página no está disponible</h1>
+        <p>El enlace puede estar desactualizado o la dirección no existe en nuestro sitio. Puedes volver a la portada para revisar estudios, columnas y actividades.</p>
+        <div class="actions">
+          <a class="btn" href="/">Volver al inicio <span aria-hidden="true">←</span></a>
+          <a class="link" href="/#columnas">Ir a columnas</a>
+          <a class="link" href="/#estudios">Ir a estudios</a>
+        </div>
+      </section>
+    </main>
+
+    <footer>Contenido Público · Centro de Estudios · Región de Valparaíso, Chile</footer>
+  </body>
+</html>

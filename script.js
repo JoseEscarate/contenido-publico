@@ -9,7 +9,7 @@ const carouselSlides = {
     { file: "7.png", alt: "Propuestas para proteger los hogares, el transporte y las regiones." },
     { file: "8.png", alt: "Movilización de transportistas en la Ruta 68 por el costo de los combustibles." },
     { file: "9.png", alt: "Indicadores de opinión pública y malestar asociado al costo de la vida." },
-    { file: "10.jpg", alt: "Cierre del análisis sobre combustibles y su impacto en la economía regional." },
+    { file: "10.webp", alt: "Cierre del análisis sobre combustibles y su impacto en la economía regional." },
   ],
   empleo: [
     { file: "01-portada.png", alt: "Portada del carrusel de empleo: Chile supera el millón de personas desocupadas." },
